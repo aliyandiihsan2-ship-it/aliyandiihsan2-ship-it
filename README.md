@@ -1,6 +1,7 @@
-## Hi there 👋
+## Hi Everyone!! 👋
 
-<!--
+![Ihsan Aliyandi](img/github-header-banner.png)
+<!-- 
 **aliyandiihsan2-ship-it/aliyandiihsan2-ship-it** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
@@ -14,3 +15,11 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+##### Skills
+<img src="https://skillicons.dev/icons?i=python,js,html,css,fastapi,vscode,mongodb,autocad,c,)](https://skillicons.dev" />    
+
+#### Connect with me
+![https://instagram.com/aliyandiihsan](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white) ![https://www.linkedin.com/in/ihsan-aliyandi-b291912a7/](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white) 
+
+
+
